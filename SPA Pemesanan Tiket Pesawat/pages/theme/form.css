@@ -1,0 +1,52 @@
+.form {
+    padding: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    
+}
+.input-date, .input-text {
+   
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgba(68, 68, 68, 0.671) ;
+}
+.input-date-2, .input-text-2 {
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgba(68, 68, 68, 0.671) ;
+    width: 50%;
+}
+select {
+    padding: 10px;
+    border-radius: 5px;
+}
+label{
+    margin-bottom: 2px;
+}
+input:focus{
+
+}
+.input-type2 {
+    display: flex;
+    justify-content: space-between;
+    min-width: 100%;
+    flex-grow: 1;
+   
+}
+.form-btn {
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+}
+.form h3 {
+    padding-left: 10px;
+}
+.btn-normal {
+    cursor: pointer;
+}

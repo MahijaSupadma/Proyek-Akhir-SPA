@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran</title>
+</head>
+<body>
+    <h2 class="h2-jadwal">Silahkan Melakukan Pembayaran/Pembatalan Pemesanan</h2>
+    <div class="hidden-modal" id="modal-1">
+    <div class="modal-10">
+    <div class="modal">
+    <h3>Konfirmasi Pembayaran</h3>
+    <h4 class="h4-modal">No Pesanan</h4>
+    <p>0512</p>
+    <h4 class="h4-modal">Maskapai</h4>
+    <p>Garuda</p>
+    <h4 class="h4-modal">Total</h4>
+    <p>1500000</p>
+    <h4 class="h4-modal">Pilih Metode Pembayaran</h4>
+    <div class="img-modal">
+    <img class="modal-img" src="Pictures/BNI.png">
+    <img class="modal-img"  src="Pictures/BRI.png">
+    </div>
+    <button onclick="document.getElementById('modal-1').style.display='none'" class="btn-normal-danger">Tutup</button>
+</div>    
+</div>
+</div>
+</div>
+ <div class="hidden-modal" id="modal-2">
+    <div class="modal-10">
+    <div class="modal">
+    <h3>Batalkan Pemesanan?</h3>
+   <div class="btn-modal">
+    <button class="btn-normal">Konfirmasi</button>
+    <button onclick="document.getElementById('modal-2').style.display='none'" class="btn-normal-danger">Tutup</button>
+</div> 
+    </div>
+</div>
+</div>
+    <table class="table-1">
+    <thead>
+    <tr>
+        <th>No Pesanan</th>
+        <th>Maskapai</th>
+        <th>Departure</th>
+        <th>Gate</th>
+        <th>Seat</th>
+        <th>Arrival</th>
+        <th>Total</th>
+        <th>Status</th>
+        <th>Aksi</th>
+    </tr>
+    </thead>
+    <tbody>
+        <tr>
+              <td>0512</td>
+              <td>Garuda</td>
+              <td>19.00</td>
+              <td>C2</td>
+              <td>C 12</td>
+              <td>21.00</td>
+              <td>Rp 1500000</td>
+              <td>Belum Dibayar</td>
+              <td><button onclick="document.getElementById('modal-1').style.display='block'" class="btn-normal">Bayar</button>
+              <button onclick="document.getElementById('modal-2').style.display='block'" class="btn-normal-danger">Batalkan</button></td>
+            </tr>
+            <tr>
+              <td>0513</td>
+              <td>Lion Air</td>
+              <td>08.00</td>
+              <td>A2</td>
+              <td>A 12</td>
+              <td>10.00</td>
+              <td>Rp 1500000</td>
+            <td>Belum Dibayar</td>
+              <td><button onclick="document.getElementById('modal-1').style.display='block'" class="btn-normal">Bayar</button>
+              <button onclick="document.getElementById('modal-2').style.display='block'" class="btn-normal-danger">Batalkan</button></td>
+            </tr>
+            <tr>
+              <td>0514</td>
+              <td>Batik Air</td>
+              <td>10.00</td>
+              <td>B2</td>
+              <td>F 12</td>
+              <td>12.00</td>
+              <td>Rp 1500000</td>
+               <td>Belum Dibayar</td>
+              <td><button onclick="document.getElementById('modal-1').style.display='block'" class="btn-normal">Bayar</button>
+              <button onclick="document.getElementById('modal-2').style.display='block'" class="btn-normal-danger">Batalkan</button></td>
+            </tr>
+            <tr>
+              <td>0544</td>
+              <td>Batik Air</td>
+              <td>21.00</td>
+              <td>A1</td>
+              <td>O 12</td>
+              <td>23.00</td>
+              <td>Rp 1500000</td>
+               <td>Belum Dibayar</td>
+              <td><button onclick="document.getElementById('modal-1').style.display='block'" class="btn-normal">Bayar</button>
+              <button onclick="document.getElementById('modal-2').style.display='block'" class="btn-normal-danger">Batalkan</button></td>
+              </tr>
+            <tr>
+              <td>0555</td>
+              <td>Lion Air</td>
+              <td>15.00</td>
+              <td>C2</td>
+              <td>C 14</td>
+              <td>17.00</td>
+              <td>Rp 1500000</td>
+               <td>Belum Dibayar</td>
+              <td><button onclick="document.getElementById('modal-1').style.display='block'" class="btn-normal">Bayar</button>
+              <button onclick="document.getElementById('modal-2').style.display='block'" class="btn-normal-danger">Batalkan</button></td>
+
+      </tr>
+      </tbody>
+    </table>
+</body>
+</html>

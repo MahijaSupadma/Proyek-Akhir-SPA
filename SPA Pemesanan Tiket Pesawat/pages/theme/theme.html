@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiket Pesawat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="table.css">
+    <link rel="stylesheet" href="button.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+    <li><a href="#/">Home</a></li>
+    <li><a href="#/Pesan_Tiket">Pesan Tiket</a></li>
+    <li><a href="#/Jadwal_Penerbangan">Jadwal Penerbangan</a></li>
+    <li><a href="#/Pembayaran">Pembayaran</a></li>
+    <li><a href="#/Riwayat_Transaksi">Riwayat Transaksi</a></li>
+    </ul>
+</nav>
+
+<main id="app">
+    <!-- Konten halaman dimuat di sini -->
+</main>
+<table class="table-1">
+    <thead>
+    <tr>
+        <th>No Pesanan</th>
+        <th>Maskapai</th>
+        <th>Total</th>
+        <th>Jenis Pembayaran</th>
+        <th>Tanggal Pembayaran</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>0512</td>
+        <td>Garuda</td>
+        <td>Rp 1500000</td>
+        <td>Cash</td>
+        <td>19/12/2025</td>
+    </tr>
+     <tr>
+    <td>0512</td>
+        <td>Garuda</td>
+        <td>Rp 1500000</td>
+        <td>Cash</td>
+        <td>19/12/2025</td>
+    </tr>
+     <tr>
+    <td>0512</td>
+        <td>Garuda</td>
+        <td>Rp 1500000</td>
+        <td>Cash</td>
+        <td>19/12/2025</td>
+    </tr>
+     <tr>
+    <td>0512</td>
+        <td>Garuda</td>
+        <td>Rp 1500000</td>
+        <td>Cash</td>
+        <td>19/12/2025</td>
+    </tr>
+    </tbody>
+</table>
+
+<button class="btn-normal">Submit</button>
+<button class="btn-small">Submit</button>
+<button class="btn-normal-danger">Cancel</button>
+<button class="btn-small-danger">Cancel</button>
+<div class="form">
+    <h3>Form</h3>
+<form>
+    <label>Input 1</label>
+    <input class="input-text" type="text">
+    <label>Input 2</label>
+    <input class="input-date" type="date">
+    <div class="input-type2">
+    <input class="input-text-2" type="text">
+    <input class="input-date-2" type="date">
+    </div>
+     <label>Input 3</label>
+    <select>
+     <option>Maskapai</option>
+     <option>Batik Air</option>
+     <option>Lion Air</option>
+     <option>Garuda</option>
+    </select>
+    <div class="form-btn">
+    <button type="submit" class="btn-normal">Submit</button>
+    <button class="btn-normal-danger">Cancel</button>
+    </div>
+</form>
+</div>
+</div>
+ <div class="hidden-modal" id="modal-1">
+    <div class="modal-10">
+    <div class="modal">
+    <h3>Konfirmasi Pembayaran</h3>
+    <form>
+    <label>Masukkan Nominal</label>
+    <input class="input-text" type="text">
+    </form>
+    <div class="btn-modal">
+    <button onclick="document.getElementById('modal-1').style.display='flex'" class="btn-normal">Bayar</button>
+    <button onclick="document.getElementById('modal-1').style.display='none'" class="btn-normal-danger">Tutup</button>
+</div>    
+</div>
+</div>
+</div>
+
+<script src="app.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

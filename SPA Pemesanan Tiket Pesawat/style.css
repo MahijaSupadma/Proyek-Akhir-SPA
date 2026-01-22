@@ -1,0 +1,192 @@
+*{
+font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+/* Home */
+.pembukaan{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;   
+    margin-bottom: 150px;       
+} 
+/*Nav*/
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: cornflowerblue;
+}
+ul li {
+    float: left;
+}
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    
+}
+ul li a:hover {
+    background-color: rgb(75, 124, 216);
+}
+/*Form */
+.form {
+    padding: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    
+}
+.input-date, .input-text {
+   
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgba(68, 68, 68, 0.671) ;
+}
+.select-type2 {
+    margin-bottom: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgba(68, 68, 68, 0.671) ;
+    width: 49.8%;
+    
+}
+select {
+    padding: 10px;
+    border-radius: 5px;
+}
+label{
+    margin: 15px 0 5px 0;
+}
+
+
+.input-type2 {
+    display: flex;
+    justify-content: space-between;
+    min-width: 100%;
+    flex-grow: 1;
+   
+}
+.form-btn {
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+}
+.form h3 {
+    padding-left: 10px;
+}
+.btn-normal {
+    cursor: pointer;
+}
+.btn-normal{
+    padding: 15px 25px;
+    background-color: cornflowerblue;
+    color: white;
+    border-radius: 5px;
+    border-style: none;
+}
+.btn-small {
+    padding: 10px 15px;
+    background-color: cornflowerblue;
+    color: white;
+    border-radius: 5px;
+    border-style: none;
+}
+.btn-normal-danger{
+    padding: 15px 25px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border-style: none;
+    cursor: pointer;
+}
+.btn-small-danger {
+    padding: 10px 15px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border-style: none;
+}
+.btn-normal:hover {
+   background-color: rgb(59, 104, 189);
+}
+
+/* Table */
+.h2-jadwal{
+    text-align: center;
+}
+
+.table-1 {
+margin: 5px 0 0 0 ;
+width: 100%;
+border-collapse: collapse;
+
+}
+.table-1 thead th {
+    background-color: cornflowerblue;
+    color: white;
+    border: solid 1px cornflowerblue;
+    padding: 10px;
+    text-align: left;
+    
+}
+.table-1 tbody td {
+    border-bottom: solid 1px grey;
+    padding: 10px;
+     text-align: left;
+    
+}
+
+/* Modal */
+.hidden-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 999;
+}
+.modal{
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    width: 25%;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2),
+                0 6px 20px rgba(0,0,0,0.19);
+                
+   
+}
+.modal-10 {
+    display: flex;
+    justify-content: center;
+   
+}
+.img-modal{
+    display: flex;
+    gap: 10px;
+}
+.h4-modal{
+    margin: 0;
+}
+.modal-img {
+    width: 120px;
+    height: 120px;
+}
+
